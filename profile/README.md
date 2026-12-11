@@ -1,0 +1,62 @@
+<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/capa.png" alt="Walkure Technologies: software for internet service providers, and for your business too" width="100%">
+
+We are a small software company from Brazil. Our products help internet service providers design, document and monitor their fiber networks, and we build websites, systems and apps for businesses of any kind.
+
+Our products are closed source, so this page shows what they do. Want to see one running? Write to **rafael@fttxmaps.com** or visit **[walkure.app](https://walkure.app)**.
+
+---
+
+### FTTx Maps · [fttxmaps.com](https://fttxmaps.com)
+
+Design and documentation of FTTH networks, from the POP to the subscriber's home.
+
+<table><tr>
+<td width="74%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttx-maps.webp" alt="FTTx Maps: boxes, cables and slack loops drawn over the satellite image of a neighborhood"></td>
+<td width="26%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttx-maps-app.webp" alt="FTTx Maps field app on a phone, with a box record open over the map"></td>
+</tr></table>
+
+- Network map with boxes, cables, poles and customers over satellite imagery
+- Splice diagram of every box and the optical power from the OLT to the customer
+- Android app for field technicians, with photos and pending tasks even without signal
+- Integration with IXC, SGP and Hubsoft, and export to DXF, KMZ and PDF
+
+### FTTx MON · [fttxmon.com](https://fttxmon.com)
+
+Network monitoring for ISPs: what went down, where, who was affected and what to do.
+
+<table><tr>
+<td width="50%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttx-mon.webp" alt="FTTx MON overview: devices up, availability, external traffic and alerts by severity"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttx-mon-topologia.webp" alt="FTTx MON POP topology: routers, switch and OLTs with traffic and utilization on each link"></td>
+</tr></table>
+
+- Overview, charts and a TV mode for the on-call team, with traffic, alerts and ONU drops on the same timeline
+- Topology of each POP and a backbone map with link utilization in color
+- One incident per failure, with the affected customers, and alerts on WhatsApp and Telegram
+- SLA, availability, traffic, capacity and on-call reports, scheduled by email
+
+### Walkure Commerce · [walkurecommerce.com](https://walkurecommerce.com)
+
+Retail management for Windows: checkout, inventory, suppliers, bills and the month's results in one program. It runs on the store's own computers and keeps selling without internet.
+
+<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/walkure-commerce.webp" alt="Walkure Commerce dashboard: sales, inventory, bills and best sellers" width="100%">
+
+### Free tools
+
+- **[OTDR Viewer](https://otdrviewer.com)**: opens OTDR measurements (SOR files) in the browser, with trace, events, losses and a PDF report. The file never leaves your computer.
+- **[FTTx Tools](https://fttxtools.com)**: PON power budget, splice diagrams, materials, labels, KMZ, fiber colors and subnets, right in the browser and without sign-up.
+
+---
+
+<details>
+<summary><b>Em português</b></summary>
+
+Somos uma empresa de software do Brasil. Nossos sistemas ajudam provedores de internet a projetar, documentar e monitorar a rede de fibra, e fazemos sites, sistemas e aplicativos para empresas de qualquer ramo.
+
+- **[FTTx Maps](https://fttxmaps.com)**: projeto e documentação da rede FTTH, do POP à casa do assinante, com app do técnico e integração com IXC, SGP e Hubsoft.
+- **[FTTx MON](https://fttxmon.com)**: monitoramento da rede do provedor, com incidentes, alertas no WhatsApp e no Telegram e relatórios de SLA.
+- **[Walkure Commerce](https://walkurecommerce.com)**: gestão para o comércio, com caixa, estoque, fornecedores e contas num programa só.
+- **[OTDR Viewer](https://otdrviewer.com)** e **[FTTx Tools](https://fttxtools.com)**: ferramentas grátis de campo, direto no navegador.
+
+O código dos nossos sistemas é fechado. Para ver algum funcionando, escreva para **rafael@fttxmaps.com** ou visite **[walkure.app](https://walkure.app)**.
+
+</details>
