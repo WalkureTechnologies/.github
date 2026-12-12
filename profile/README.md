@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/capa.png" alt="Walkure Technologies: software for internet service providers, and for your business too" width="100%">
+<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/capa-2.png" alt="Walkure Technologies: software for internet service providers, and for your business too" width="100%">
 
 We are a small software company from Brazil. Our products help internet service providers design, document and monitor their fiber networks, and we build websites, systems and apps for businesses of any kind.
 
