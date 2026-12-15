@@ -44,7 +44,7 @@ Retail management for Windows: checkout, inventory, suppliers, bills and the mon
 
 Task boards and a sales pipeline for teams. A deal won in the pipeline becomes a setup card on the board, already linked to the customer.
 
-<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/walkure-flow.webp" alt="Walkure Flow: the installations board with cards in the Scheduled, On the way and Done columns, the month's won value and the team chat" width="100%">
+<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/walkure-flow-2.webp" alt="Walkure Flow: the installations board with cards in the Scheduled, On the way and Done columns, the month's won value and the team chat" width="100%">
 
 - Boards with lists, cards, due dates, checklists, labels and comments, with drag and drop that also works on touch
 - Sales pipeline with stages, deal value, next steps and the deals going cold
