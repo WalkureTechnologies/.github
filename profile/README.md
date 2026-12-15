@@ -40,6 +40,17 @@ Retail management for Windows: checkout, inventory, suppliers, bills and the mon
 
 <img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/walkure-commerce.webp" alt="Walkure Commerce dashboard: sales, inventory, bills and best sellers" width="100%">
 
+### Walkure Flow · [walkureflow.com](https://walkureflow.com)
+
+Task boards and a sales pipeline for teams. A deal won in the pipeline becomes a setup card on the board, already linked to the customer.
+
+<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/walkure-flow.webp" alt="Walkure Flow: the installations board with cards in the Scheduled, On the way and Done columns, the month's won value and the team chat" width="100%">
+
+- Boards with lists, cards, due dates, checklists, labels and comments, with drag and drop that also works on touch
+- Sales pipeline with stages, deal value, next steps and the deals going cold
+- Contacts with their deals, activities and cards
+- Team chat and invites by single-use link
+
 ### Free tools
 
 - **[OTDR Viewer](https://otdrviewer.com)**: opens OTDR measurements (SOR files) in the browser, with trace, events, losses and a PDF report. The file never leaves your computer.
@@ -55,6 +66,7 @@ Somos uma empresa de software do Brasil. Nossos sistemas ajudam provedores de in
 - **[FTTx Maps](https://fttxmaps.com)**: projeto e documentação da rede FTTH, do POP à casa do assinante, com app do técnico e integração com IXC, SGP e Hubsoft.
 - **[FTTx MON](https://fttxmon.com)**: monitoramento da rede do provedor, com incidentes, alertas no WhatsApp e no Telegram e relatórios de SLA.
 - **[Walkure Commerce](https://walkurecommerce.com)**: gestão para o comércio, com caixa, estoque, fornecedores e contas num programa só.
+- **[Walkure Flow](https://walkureflow.com)**: quadros de tarefas e funil de vendas para equipes; a venda fechada vira cartão de implantação no quadro.
 - **[OTDR Viewer](https://otdrviewer.com)** e **[FTTx Tools](https://fttxtools.com)**: ferramentas grátis de campo, direto no navegador.
 
 O código dos nossos sistemas é fechado. Para ver algum funcionando, escreva para **rafael@fttxmaps.com** ou visite **[walkure.app](https://walkure.app)**.
