@@ -34,6 +34,20 @@ Network monitoring for ISPs: what went down, where, who was affected and what to
 - One incident per failure, with the affected customers, and alerts on WhatsApp and Telegram
 - SLA, availability, traffic, capacity and on-call reports, scheduled by email
 
+### Symotec Maps · [maps.symotec.am](https://maps.symotec.am)
+
+Design, document and run your FTTx network. Built for Symotec LLC, Armenia · [symotecmaps.com](https://symotecmaps.com)
+
+<table><tr>
+<td width="74%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/symotec-maps.webp" alt="Symotec Maps: enclosures, cables and customers drawn over the satellite image of a neighborhood"></td>
+<td width="26%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/symotec-maps-app.webp" alt="Symotec Maps field app on a phone, with the network over the map"></td>
+</tr></table>
+
+- Signal at every port, traced back to the OLT
+- Color code per cable type: TIA-598 or your own
+- Fully offline: network, diagrams and street map
+- Field mode for technicians, Project mode for designers
+
 ### Walkure Commerce · [walkurecommerce.com](https://walkurecommerce.com)
 
 Retail management for Windows: checkout, inventory, suppliers, bills and the month's results in one program. It runs on the store's own computers and keeps selling without internet.
@@ -65,6 +79,7 @@ Somos uma empresa de software do Brasil. Nossos sistemas ajudam provedores de in
 
 - **[FTTx Maps](https://fttxmaps.com)**: projeto e documentação da rede FTTH, do POP à casa do assinante, com app do técnico e integração com IXC, SGP e Hubsoft.
 - **[FTTx MON](https://fttxmon.com)**: monitoramento da rede do provedor, com incidentes, alertas no WhatsApp e no Telegram e relatórios de SLA.
+- **[Symotec Maps](https://maps.symotec.am)**: o sistema de documentação de rede FTTH que fizemos para a Symotec LLC, da Armênia ([symotecmaps.com](https://symotecmaps.com)).
 - **[Walkure Commerce](https://walkurecommerce.com)**: gestão para o comércio, com caixa, estoque, fornecedores e contas num programa só.
 - **[Walkure Flow](https://walkureflow.com)**: quadros de tarefas e funil de vendas para equipes; a venda fechada vira cartão de implantação no quadro.
 - **[OTDR Viewer](https://otdrviewer.com)** e **[FTTx Tools](https://fttxtools.com)**: ferramentas grátis de campo, direto no navegador.
