@@ -56,14 +56,25 @@ Retail management for Windows: checkout, inventory, suppliers, bills and the mon
 
 ### Walkure Flow · [walkureflow.com](https://walkureflow.com)
 
-Task boards and a sales pipeline for teams. A deal won in the pipeline becomes a setup card on the board, already linked to the customer.
+Work boards for teams: every task on a card, with an owner and a due date. Sign-up is open on the website.
 
-<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/walkure-flow-2.webp" alt="Walkure Flow: the installations board with cards in the Scheduled, On the way and Done columns, the month's won value and the team chat" width="100%">
+<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/walkure-flow-3.webp" alt="Walkure Flow: the installations board with cards in the Scheduled, On the way and Done columns, the month's won value and the team chat" width="100%">
 
-- Boards with lists, cards, due dates, checklists, labels and comments, with drag and drop that also works on touch
-- Sales pipeline with stages, deal value, next steps and the deals going cold
-- Contacts with their deals, activities and cards
-- Team chat and invites by single-use link
+- Boards with drag and drop, checklists, labels, comments and history, updated live for the whole team
+- My tasks on the phone: the technician sees the day in order of due date and completes a card with one tap
+- Sales pipeline alongside the boards: a won deal becomes a card in one click
+- Teams, roles, workload per person and built-in team chat
+
+### Walkure Cliente · in development
+
+Subscriber app for ISPs, on Android and iPhone, with the provider's own name, icon and colors.
+
+<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/walkure-cliente.webp" alt="Three Walkure Cliente screens on a phone: bills, the home screen with the internet status, and help" width="100%">
+
+- Bills paid by Pix or boleto
+- Wi-Fi password change and the list of connected devices
+- Connection status from the provider to the home, showing where it stopped
+- Guided help and support chat
 
 ### Free tools
 
@@ -81,7 +92,8 @@ Somos uma empresa de software do Brasil. Nossos sistemas ajudam provedores de in
 - **[FTTx MON](https://fttxmon.com)**: monitoramento da rede do provedor, com incidentes, alertas no WhatsApp e no Telegram e relatórios de SLA.
 - **[Symotec Maps](https://maps.symotec.am)**: o sistema de documentação de rede FTTH que fizemos para a Symotec LLC, da Armênia ([symotecmaps.com](https://symotecmaps.com)).
 - **[Walkure Commerce](https://walkurecommerce.com)**: gestão para o comércio, com caixa, estoque, fornecedores e contas num programa só.
-- **[Walkure Flow](https://walkureflow.com)**: quadros de tarefas e funil de vendas para equipes; a venda fechada vira cartão de implantação no quadro.
+- **[Walkure Flow](https://walkureflow.com)**: quadros de trabalho para a equipe, com cada tarefa num cartão, com dono e prazo; o funil de vendas e o chat ficam do lado.
+- **Walkure Cliente** (em desenvolvimento): app do assinante com a marca do provedor, para pagar a fatura, cuidar do Wi-Fi, ver a situação da conexão e falar com o suporte.
 - **[OTDR Viewer](https://otdrviewer.com)** e **[FTTx Tools](https://fttxtools.com)**: ferramentas grátis de campo, direto no navegador.
 
 O código dos nossos sistemas é fechado. Para ver algum funcionando, escreva para **rafael@fttxmaps.com** ou visite **[walkure.app](https://walkure.app)**.
