@@ -56,25 +56,35 @@ Retail management for Windows: checkout, inventory, suppliers, bills and the mon
 
 ### Walkure Flow · [walkureflow.com](https://walkureflow.com)
 
-Work boards for teams: every task on a card, with an owner and a due date. Sign-up is open on the website.
+Work boards for teams: who's on it, by when, and where it stands. Sign-up is open on the website.
 
-<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/walkure-flow-3.webp" alt="Walkure Flow: the installations board with cards in the Scheduled, On the way and Done columns, the month's won value and the team chat" width="100%">
+<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/walkure-flow-4.webp" alt="Walkure Flow: the installations board with cards in the Scheduled, On the way and Done columns, the month's won value and the team chat" width="100%">
 
 - Boards with drag and drop, checklists, labels, comments and history, updated live for the whole team
 - My tasks on the phone: the technician sees the day in order of due date and completes a card with one tap
 - Sales pipeline alongside the boards: a won deal becomes a card in one click
 - Teams, roles, workload per person and built-in team chat
 
-### Walkure Cliente · in development
+### Walkure Cliente · final stage
 
-Subscriber app for ISPs, on Android and iPhone, with the provider's own name, icon and colors.
+A subscriber app and a customer portal for ISPs, with the provider's own name, icon and colors.
 
-<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/walkure-cliente.webp" alt="Three Walkure Cliente screens on a phone: bills, the home screen with the internet status, and help" width="100%">
+**App**, for Android and iPhone
+
+<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/cliente-app.webp" alt="Four screens of the Walkure Cliente app: bills, home with the internet status, slow internet test and home Wi-Fi" width="100%">
 
 - Bills paid by Pix or boleto
 - Wi-Fi password change and the list of connected devices
-- Connection status from the provider to the home, showing where it stopped
-- Guided help and support chat
+- Company notices on the phone
+
+**Customer portal**, in the browser
+
+<img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/cliente-central.webp" alt="Walkure customer portal: internet status, the December bill and usage over the last 7 days" width="100%">
+
+- Bills, contracts, invoices and the yearly payment statement
+- Data usage by day and by month
+
+Both run a test that shows where the connection stopped, and both have a support chat.
 
 ### Free tools
 
@@ -92,8 +102,8 @@ Somos uma empresa de software do Brasil. Nossos sistemas ajudam provedores de in
 - **[FTTx MON](https://fttxmon.com)**: monitoramento da rede do provedor, com incidentes, alertas no WhatsApp e no Telegram e relatórios de SLA.
 - **[Symotec Maps](https://maps.symotec.am)**: o sistema de documentação de rede FTTH que fizemos para a Symotec LLC, da Armênia ([symotecmaps.com](https://symotecmaps.com)).
 - **[Walkure Commerce](https://walkurecommerce.com)**: gestão para o comércio, com caixa, estoque, fornecedores e contas num programa só.
-- **[Walkure Flow](https://walkureflow.com)**: quadros de trabalho para a equipe, com cada tarefa num cartão, com dono e prazo; o funil de vendas e o chat ficam do lado.
-- **Walkure Cliente** (em desenvolvimento): app do assinante com a marca do provedor, para pagar a fatura, cuidar do Wi-Fi, ver a situação da conexão e falar com o suporte.
+- **[Walkure Flow](https://walkureflow.com)**: quadros de trabalho para a equipe: quem faz, até quando e em que pé está; o funil de vendas e o chat ficam do lado.
+- **Walkure Cliente** (em fase final): aplicativo e Central do Cliente com a marca do provedor. No celular ou no navegador, o assinante paga a fatura, testa a internet e fala com o suporte; a central mostra também o consumo, os contratos e as notas fiscais.
 - **[OTDR Viewer](https://otdrviewer.com)** e **[FTTx Tools](https://fttxtools.com)**: ferramentas grátis de campo, direto no navegador.
 
 O código dos nossos sistemas é fechado. Para ver algum funcionando, escreva para **rafael@fttxmaps.com** ou visite **[walkure.app](https://walkure.app)**.
