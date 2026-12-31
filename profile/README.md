@@ -25,8 +25,8 @@ Design and documentation of FTTH networks, from the POP to the subscriber's home
 Network monitoring for ISPs: what went down, where, who was affected and what to do.
 
 <table><tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttx-mon.webp" alt="FTTx MON overview: devices up, availability, external traffic and alerts by severity"></td>
-<td width="50%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttx-mon-topologia.webp" alt="FTTx MON POP topology: routers, switch and OLTs with traffic and utilization on each link"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttx-mon-2.webp" alt="FTTx MON overview: devices up, availability, external traffic and alerts by severity"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttx-mon-topologia-2.webp" alt="FTTx MON topology of the whole network: edge router, switches and OLTs with traffic and utilization on each link"></td>
 </tr></table>
 
 - Overview, charts and a TV mode for the on-call team, with traffic, alerts and ONU drops on the same timeline
