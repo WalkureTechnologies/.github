@@ -11,8 +11,8 @@ Our products are closed source, so this page shows what they do. Want to see one
 Design and documentation of FTTH networks, from the POP to the subscriber's home.
 
 <table><tr>
-<td width="74%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttx-maps.webp" alt="FTTx Maps: boxes, cables and slack loops drawn over the satellite image of a neighborhood"></td>
-<td width="26%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttx-maps-app.webp" alt="FTTx Maps field app on a phone, with a box record open over the map"></td>
+<td width="74%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttx-maps-2.webp" alt="FTTx Maps: boxes, cables and slack loops drawn over the satellite image of a neighborhood"></td>
+<td width="26%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttx-maps-app-2.webp" alt="FTTx Maps field app on a phone, with a box record open over the map"></td>
 </tr></table>
 
 - Network map with boxes, cables, poles and customers over satellite imagery
