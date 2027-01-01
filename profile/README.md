@@ -34,6 +34,20 @@ Network monitoring for ISPs: what went down, where, who was affected and what to
 - One incident per failure, with the affected customers, and alerts on WhatsApp and Telegram
 - SLA, availability, traffic, capacity and on-call reports, scheduled by email
 
+### FTTxOne · in development · [fttxone.com](https://fttxone.com)
+
+Management system for ISPs, built to work with FTTx Maps and FTTx MON: the customer record also shows the enclosure, the port and the ONU signal.
+
+<table><tr>
+<td width="50%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttxone-painel.webp" alt="FTTxOne dashboard: what needs solving today, the amount received this month and the billed versus received chart"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/WalkureTechnologies/.github/main/profile/img/fttxone-clientes.webp" alt="Customer record in FTTxOne, with contract, finance, connection and support history"></td>
+</tr></table>
+
+- Sales pipeline, plans, contracts and the customer record
+- Billing cycles, collection rules and accounts payable
+- Tickets, work orders and the technicians' schedule
+- PPPoE and IPoE logins, suspension and ONU activation through FTTx MON
+
 ### Symotec Maps · [maps.symotec.am](https://maps.symotec.am)
 
 Design, document and run your FTTx network. Built for Symotec LLC, Armenia · [symotecmaps.com](https://symotecmaps.com)
@@ -100,6 +114,7 @@ Somos uma empresa de software do Brasil. Nossos sistemas ajudam provedores de in
 
 - **[FTTx Maps](https://fttxmaps.com)**: projeto e documentação da rede FTTH, do POP à casa do assinante, com app do técnico e integração com IXC, SGP e Hubsoft.
 - **[FTTx MON](https://fttxmon.com)**: monitoramento da rede do provedor, com incidentes, alertas no WhatsApp e no Telegram e relatórios de SLA.
+- **[FTTxOne](https://fttxone.com)** (em desenvolvimento): sistema de gestão para provedores, com comercial, financeiro, atendimento e rede, ligado ao FTTx Maps e ao FTTx MON.
 - **[Symotec Maps](https://maps.symotec.am)**: o sistema de documentação de rede FTTH que fizemos para a Symotec LLC, da Armênia ([symotecmaps.com](https://symotecmaps.com)).
 - **[Walkure Commerce](https://walkurecommerce.com)**: gestão para o comércio, com caixa, estoque, fornecedores e contas num programa só.
 - **[Walkure Flow](https://walkureflow.com)**: quadros de trabalho para a equipe: quem faz, até quando e em que pé está; o funil de vendas e o chat ficam do lado.
